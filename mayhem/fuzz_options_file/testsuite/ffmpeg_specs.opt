@@ -1,0 +1,1 @@
+--left-demuxer "rawvideo:pixel_format=rgb24,video_size=320x240,framerate=10" --decoder ":strict=-2,threads=4" --hwaccel "vaapi:/dev/dri/renderD128"

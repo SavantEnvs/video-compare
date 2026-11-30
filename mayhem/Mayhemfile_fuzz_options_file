@@ -1,0 +1,9 @@
+project: savantenvs/video-compare
+target: fuzz_options_file
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_options_file/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_options_file
+    libfuzzer: true
+    timeout: 10

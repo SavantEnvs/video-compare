@@ -1,0 +1,9 @@
+project: savantenvs/video-compare
+target: fuzz_media_file
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_media_file/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_media_file @@
+    afl: true
+    timeout: 10

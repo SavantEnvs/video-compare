@@ -1,0 +1,1 @@
+-T auto:off -M mobius:hable -L 850 -R 1000 -B 2:1.5 -C bt2020nc: -A pc:tv -P bt709:bt2020 -N :smpte2084

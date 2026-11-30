@@ -1,0 +1,1 @@
+--scope-color-mode '::rgb' --scope-size 1024x256 --histogram-options 'display_mode=parade' -x 16:9 -k content -a pp -f 10 -s -1.5 -U 1.25

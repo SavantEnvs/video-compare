@@ -1,0 +1,1 @@
+-w 800x600 -m vstack -t x25.025/24-1:30.5 --conversion-size 1920x1440 --conversion-fit native

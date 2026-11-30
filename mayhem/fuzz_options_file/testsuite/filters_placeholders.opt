@@ -1,0 +1,2 @@
+# comment
+-i "scale=1920:-2,delogo=x=10:y=10:w=100:h=70" -l format=gray -r yadif "left file.mp4" "right ${LEFT}.mp4"
